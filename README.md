@@ -7,7 +7,6 @@
 - 🎬 Self-taught in **Content Creation, Digital Marketing & Automation**
 - ♟️ Competitive chess player at USP
 - 🌎 Fluent in **Spanish**, **Portuguese** and **English**
-- ⚡ **Fun Facts:** ♟️ 🏐 🎬
 
 <br>
 
